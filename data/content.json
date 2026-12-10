@@ -1,0 +1,96 @@
+{
+  "empresa": {
+    "nome": "Solaris Energia",
+    "slogan": "Energia solar sob medida para quem quer pagar menos",
+    "whatsapp": "5524999446503",
+    "telefone": "(24) 99944-6503",
+    "email": "contato@seudominio.com.br",
+    "endereco": "Rua Exemplo, 123, Centro",
+    "cidade": "Sua cidade, UF",
+    "horario": "Segunda a sexta, das 8h às 18h",
+    "instagram": "https://instagram.com/seuperfil",
+    "cnpj": "00.000.000/0001-00",
+    "crea": "CREA-XX 000000"
+  },
+  "tema": { "destaque": "#FFA41B" },
+  "hero": {
+    "selo": "Energia solar para casas, empresas e propriedades rurais",
+    "a": "Sua conta de luz pode cair",
+    "b": "até 90%",
+    "c": "com a energia do sol",
+    "sub": "Projeto, instalação e homologação completos, com equipe própria e garantia por escrito. Descubra em 30 segundos quanto você economizaria.",
+    "cta1": "Simular minha economia",
+    "cta2": "Falar no WhatsApp"
+  },
+  "stats": [
+    { "valor": 120, "dec": 0, "sufixo": "+", "rotulo": "projetos entregues" },
+    { "valor": 1.8, "dec": 1, "sufixo": " MWp", "rotulo": "de potência instalada" },
+    { "valor": 8, "dec": 0, "sufixo": " anos", "rotulo": "de mercado" },
+    { "valor": 4.9, "dec": 1, "sufixo": "★", "rotulo": "avaliação dos clientes" }
+  ],
+  "selos": ["Painéis Tier 1", "Inversores com 10 anos de garantia", "Homologação na concessionária", "Equipe própria certificada"],
+  "sim": {
+    "tarifa": 0.95,
+    "taxaMin": 50,
+    "potenciaPainel": 550,
+    "precoKwp": 4300,
+    "reajuste": 6,
+    "degradacao": 0.7,
+    "eficiencia": 78,
+    "regioes": [
+      { "nome": "Sudeste", "hsp": 5.0 },
+      { "nome": "Sul", "hsp": 4.5 },
+      { "nome": "Centro-Oeste", "hsp": 5.3 },
+      { "nome": "Nordeste", "hsp": 5.5 },
+      { "nome": "Norte", "hsp": 4.8 }
+    ]
+  },
+  "passos": [
+    { "t": "Simulação e visita técnica", "d": "Você simula online e agendamos uma visita para medir o telhado, avaliar sombras e conferir o padrão de entrada.", "prazo": "Dia 1" },
+    { "t": "Projeto e proposta", "d": "Dimensionamos o sistema ideal para o seu consumo e entregamos proposta com valores, geração estimada e retorno.", "prazo": "Até 5 dias" },
+    { "t": "Homologação", "d": "Cuidamos de toda a documentação e do pedido de acesso na distribuidora de energia.", "prazo": "Conforme a concessionária" },
+    { "t": "Instalação", "d": "Nossa equipe instala painéis, estruturas e inversor com segurança e acabamento limpo.", "prazo": "1 a 3 dias" },
+    { "t": "Ligação e acompanhamento", "d": "Após a vistoria, o sistema é conectado à rede. Você acompanha a geração e conta com suporte.", "prazo": "Pós-vistoria" }
+  ],
+  "beneficios": [
+    { "t": "Economia desde o primeiro mês", "d": "A energia gerada vira crédito e abate o consumo da sua conta, mês após mês." },
+    { "t": "Valorização do imóvel", "d": "Imóveis com geração própria são mais atrativos e têm custo de manutenção previsível." },
+    { "t": "Proteção contra reajustes", "d": "Você reduz a exposição aos aumentos da tarifa de energia nos próximos 25 anos." },
+    { "t": "Energia limpa", "d": "Menos emissões e mais sustentabilidade, sem mudar a sua rotina." }
+  ],
+  "projetos": [
+    { "id": "res-telhado-ceramico", "titulo": "Residência com telhado cerâmico", "tipo": "residencial", "cidade": "Cidade exemplo, UF", "kwp": 6.6, "placas": 12, "geracao": 770, "economia": 730, "ano": 2025,
+      "descricao": "Sistema de 12 módulos em telhado cerâmico, com inversor string e monitoramento por aplicativo. Instalado em 2 dias.",
+      "imagens": ["assets/img/telhado-ceramico.webp", "assets/img/hero-casa.webp"] },
+    { "id": "res-jardim", "titulo": "Casa de alto padrão", "tipo": "residencial", "cidade": "Cidade exemplo, UF", "kwp": 8.25, "placas": 15, "geracao": 965, "economia": 915, "ano": 2025,
+      "descricao": "Projeto dimensionado para ar-condicionado e climatização de piscina, com estrutura discreta e acabamento limpo.",
+      "imagens": ["assets/img/hero-casa.webp", "assets/img/telhado-ceramico.webp"] },
+    { "id": "com-laje", "titulo": "Comércio com instalação em laje", "tipo": "comercial", "cidade": "Cidade exemplo, UF", "kwp": 13.2, "placas": 24, "geracao": 1545, "economia": 1470, "ano": 2024,
+      "descricao": "Estruturas de inclinação ajustada em laje, com inversor trifásico. Retorno estimado em menos de 4 anos.",
+      "imagens": ["assets/img/equipe-laje.webp", "assets/img/instalacao-paineis.webp"] },
+    { "id": "ind-galpao", "titulo": "Galpão industrial", "tipo": "comercial", "cidade": "Cidade exemplo, UF", "kwp": 33, "placas": 60, "geracao": 3860, "economia": 3670, "ano": 2024,
+      "descricao": "Cobertura metálica com 60 módulos, instalação com linha de vida e equipe certificada em NR-35.",
+      "imagens": ["assets/img/instalacao-paineis.webp", "assets/img/equipe-laje.webp"] },
+    { "id": "usina-solo", "titulo": "Usina de solo em propriedade rural", "tipo": "rural", "cidade": "Cidade exemplo, UF", "kwp": 74.8, "placas": 136, "geracao": 8780, "economia": 8340, "ano": 2025,
+      "descricao": "Usina com estruturas fixas em solo para irrigação e agroindústria, com acompanhamento de geração.",
+      "imagens": ["assets/img/usina-solo.webp", "assets/img/por-do-sol.webp"] }
+  ],
+  "depoimentos": [
+    { "nome": "Nome do cliente", "papel": "Residência, cidade exemplo", "texto": "A conta que vinha acima de R$ 800 caiu para a taxa mínima. A equipe foi pontual e deixou tudo organizado." },
+    { "nome": "Nome do cliente", "papel": "Comércio, cidade exemplo", "texto": "Fizeram o projeto, cuidaram da concessionária e explicaram cada etapa. O retorno está dentro do que prometeram." },
+    { "nome": "Nome do cliente", "papel": "Propriedade rural, cidade exemplo", "texto": "Atendimento transparente do começo ao fim. Acompanho a geração pelo celular todo dia." }
+  ],
+  "faq": [
+    { "q": "Quanto custa um sistema de energia solar?", "a": "Depende do seu consumo. Como referência, o investimento costuma ficar entre R$ 4.000 e R$ 5.000 por kWp instalado. Use o simulador para uma estimativa e agende a visita para uma proposta fechada." },
+    { "q": "Funciona em dias nublados e à noite?", "a": "Em dias nublados o sistema gera menos, mas gera. À noite você consome energia da rede e usa os créditos acumulados durante o dia. Por isso o cálculo é feito com a média anual." },
+    { "q": "Em quanto tempo o sistema fica pronto?", "a": "A instalação leva de 1 a 3 dias. O prazo total depende da homologação pela distribuidora de energia, que varia por região." },
+    { "q": "Preciso trocar o telhado?", "a": "Na maioria dos casos, não. Avaliamos o estado e o tipo da cobertura na visita técnica e indicamos a melhor estrutura de fixação." },
+    { "q": "Qual a garantia?", "a": "Os módulos têm garantia de desempenho de longo prazo e os inversores contam com garantia do fabricante. Os prazos exatos constam na proposta." },
+    { "q": "Como funciona a compensação de energia?", "a": "A Lei 14.300/2022 regula a geração distribuída: a energia que você injeta na rede vira crédito para abater o consumo. Novos acessos pagam gradualmente a parcela de uso da rede (Fio B). Na proposta, calculamos o cenário exato para a sua distribuidora." }
+  ],
+  "seo": {
+    "titulo": "Energia solar | Projeto, instalação e homologação | Solaris Energia",
+    "descricao": "Reduza sua conta de luz com energia solar. Simule sua economia, veja projetos entregues e solicite uma proposta gratuita."
+  },
+  "analytics": { "ga4": "", "metaPixel": "" }
+}

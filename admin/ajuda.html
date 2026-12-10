@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Como criar a chave de acesso</title><link rel="stylesheet" href="admin.css"></head>
+<body><main class="doc"><a href="index.html">← Voltar ao painel</a><h1>Como criar a chave de acesso (token)</h1>
+<p>O painel salva as alterações diretamente no repositório do site no GitHub. Para isso, ele precisa de uma chave de acesso que só você tem. Faça uma vez:</p>
+<ol>
+<li>Entre no GitHub e abra <b>Settings</b> (foto de perfil) → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b>.</li>
+<li>Clique em <b>Generate new token</b> e dê um nome (ex.: "Painel do site").</li>
+<li>Em <b>Expiration</b>, escolha um prazo (ex.: 1 ano).</li>
+<li>Em <b>Repository access</b>, marque <b>Only select repositories</b> e escolha apenas o repositório do site.</li>
+<li>Em <b>Permissions → Repository permissions</b>, coloque <b>Contents: Read and write</b>.</li>
+<li>Clique em <b>Generate token</b> e copie o código (começa com <code>github_pat_</code>). Ele aparece uma única vez.</li>
+<li>No painel, informe o repositório (<code>usuario/nome-do-repositorio</code>), a branch (normalmente <code>main</code>) e cole o token.</li>
+</ol>
+<h2>Cuidados</h2>
+<ul><li>A chave é a "senha" do painel: não compartilhe e não envie por mensagem.</li>
+<li>Em computador de uso comum, não marque "Lembrar neste dispositivo" e clique em <b>Sair</b> ao terminar.</li>
+<li>Se perder a chave ou suspeitar de vazamento, apague-a no GitHub e crie outra.</li></ul>
+<h2>Como funciona</h2>
+<p>Ao clicar em <b>Publicar</b>, o painel envia as fotos novas e atualiza o arquivo <code>data/content.json</code>. O GitHub Pages leva cerca de 1 a 2 minutos para exibir a mudança no site. Use <b>Pré-visualizar</b> para ver o resultado antes de publicar e <b>Histórico</b> para voltar a uma versão anterior.</p>
+</main></body></html>
